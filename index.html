@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Sign-Up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Roll Number: F2023065027</h1>
+    <h1>Name: Arslan Ahmad</h1>
+
+    <h2>University Admission Sign-Up Form</h2>
+
+    <form id="admissionForm" novalidate>
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName">
+        <p class="error" id="fullNameError"></p>
+
+        <label for="rollNumber">Roll Number</label>
+        <input type="text" id="rollNumber">
+        <p class="error" id="rollNumberError"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <p class="error" id="emailError"></p>
+
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile">
+        <p class="error" id="mobileError"></p>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob">
+        <p class="error" id="dobError"></p>
+
+        <label for="course">Course</label>
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Software Engineering">Software Engineering</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+        <p class="error" id="courseError"></p>
+
+        <label>Gender</label>
+        <div class="choices">
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+        <p class="error" id="genderError"></p>
+
+        <label>Interests or Subjects</label>
+        <div class="choices">
+            <label><input type="checkbox" name="interests" value="Programming"> Programming</label>
+            <label><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+            <label><input type="checkbox" name="interests" value="Artificial Intelligence"> Artificial Intelligence</label>
+        </div>
+        <p class="error" id="interestsError"></p>
+
+        <label for="address">Address or Statement of Purpose</label>
+        <textarea id="address" rows="4"></textarea>
+        <p class="error" id="addressError"></p>
+
+        <label for="password">Password</label>
+        <input type="password" id="password">
+        <p class="error" id="passwordError"></p>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword">
+        <p class="error" id="confirmPasswordError"></p>
+
+        <div class="choices">
+            <label><input type="checkbox" id="terms"> I agree to the terms and conditions</label>
+        </div>
+        <p class="error" id="termsError"></p>
+
+        <button type="submit" id="submitBtn">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <div id="result">
+        <p id="message"></p>
+        <pre id="jsonResponse"></pre>
+    </div>
+</body>
+</html>
